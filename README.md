@@ -1,27 +1,28 @@
 # Hi there, I'm Vishal! 👋
 
 <p align="left">
-  <strong>Turning ideas into code and bugs into lessons.</strong> 
+  <strong>AI-Assisted Developer | Social Media Influencer | Problem Solver</strong> 
 </p>
 
-I'm a passionate developer and a Bachelor of Computer Applications (BCA) student based in Maharashtra, India. I specialize in **AI-Assisted Development**, using modern AI tools to build smart, efficient, and user-friendly web applications.
+Welcome to my GitHub! I specialize in **AI-Assisted Development** and content creation. I don't just write code; I use AI to rapidly turn ideas into reality. My focus is on smart problem-solving and building functional tools without getting slowed down by traditional limits.
 
-### 👨‍💻 About Me
-- 🎓 Currently pursuing my BCA and building my foundation in computer science.
-- 🚀 Exploring the power of **Google AI Studio** and the **Gemini API** to create productivity tools (like *Study-Prodigy*).
-- 🧠 I believe in working smart—leveraging AI to write better logic and structure.
-- 📫 How to reach me: [Add your LinkedIn link or Email here]
+As a social media influencer, I heavily leverage AI tools to create, edit, and optimize engaging content for my audience.
+
+### 👨‍💻 What I Do
+- ⚡ **Superpower:** Turning complex ideas into working realities quickly and efficiently using AI.
+- 🤖 **AI-Assisted Building:** Using prompt engineering and AI Studios to build web apps (like *Study-Prodigy*).
+- 🎥 **Content Creation:** Utilizing advanced AI tools for content generation, video editing, and digital growth.
+- 📫 **Reach out to me:** Drop an email at [vdhule328@gmail.com](mailto:vdhule328@gmail.com)
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ My AI & Creator Stack
 
 <p align="left">
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Google%20AI%20Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Studio" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude AI" />
+  <img src="https://img.shields.io/badge/Content%20Creation-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Content Creation" />
 </p>
 
 ---
@@ -29,5 +30,5 @@ I'm a passionate developer and a Bachelor of Computer Applications (BCA) student
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishaldhule&show_icons=true&theme=tokyonight&hide_border=true" alt="Vishal's GitHub stats" />
+  <img src="https://github.readme-stats.vercel.app/api?username=vishaldhule&show_icons=true&theme=tokyonight&hide_border=true" alt="Vishal's GitHub stats" />
 </p>
