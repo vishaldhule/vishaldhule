@@ -24,11 +24,3 @@ As a social media influencer, I heavily leverage AI tools to create, edit, and o
   <img src="https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude AI" />
   <img src="https://img.shields.io/badge/Content%20Creation-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Content Creation" />
 </p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github.readme-stats.vercel.app/api?username=vishaldhule&show_icons=true&theme=tokyonight&hide_border=true" alt="Vishal's GitHub stats" />
-</p>
